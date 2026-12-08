@@ -1,14 +1,14 @@
-# tdf-newsroom
+# The Doll Files newsroom
 
-How The Doll Files, a one-person publication, runs on AI agents. These are the actual workflows, written down from the working records, plus an index of what has shipped and sanitized examples of the scripts the agents wrote.
+I run the editorial desk. Specialized Grok Bots help turn an original argument into a sourced article, a static-site build and a film package. ChatGPT Work shares rendering duties and maintains operational records. I approve each public edition.
 
-I'm the founder and I'm not an engineer. I write the arguments, set the rules and approve anything public. The agents do the rest of the work described here. This repo is documentation, not a product. There's no install step.
+Start with [the Jensen II release](docs/jensen-release.md), then follow an edition through the [operating architecture](docs/architecture.md). The [working examples](examples/) identify the founder as specifier and Grok Bot as code author.
 
 ## What's here
 
 | File | What it covers |
 |---|---|
-| [docs/publishing-pipeline.md](docs/publishing-pipeline.md) | How a piece goes from idea to X Article to site page |
+| [docs/publishing-pipeline.md](docs/publishing-pipeline.md) | Historical X-first release sequence and its verification checks |
 | [docs/verification-rules.md](docs/verification-rules.md) | VERIFIED / UNVERIFIED labels and what happens when a check fails |
 | [docs/routines.md](docs/routines.md) | The recurring reports: nightly newsroom report, morning brief, daily video brief |
 | [docs/video-packages.md](docs/video-packages.md) | How a silent, faceless video essay gets packaged for release |
@@ -18,7 +18,7 @@ I'm the founder and I'm not an engineer. I write the arguments, set the rules an
 | [DELIVERABLES.md](DELIVERABLES.md) | Every published File, newest first, from the live sitemap |
 | [examples/](examples/) | Scripts and files the agents wrote, copied as written except marked redactions |
 
-## Honest numbers
+## Dated operating snapshot
 
 - 49 Files published on thedollfiles.com since Oct 16, 2026 (sitemap checked Dec 5, 2026: 64 URLs, 49 under /files/).
 - 3 public videos on YouTube and 3 embedded on the site (checked Dec 5, 2026). View counts are in single and low double digits.

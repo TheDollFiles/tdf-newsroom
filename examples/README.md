@@ -15,5 +15,18 @@ Copied unchanged except where a line is marked `[REDACTED]`. Redactions cover an
 | `routine-nightly-report-GENERIC.md` | The nightly report routine, rewritten generically | names, paths, assignments |
 
 Notes:
-- The scripts depend on local fonts, images and data files that aren't included, so they won't run as-is. They're shown as written.
+- The image and analytics examples depend on fonts, media, environment settings or data from the original workspace. The Markdown converter uses the Python standard library and can be tried independently.
 - Working-folder paths were replaced with `[REDACTED]`. They didn't hold personal data, and they aren't published here.
+
+## Try the manuscript converter
+
+From the repository root, use a disposable directory and a sample you can inspect in full.
+
+```sh
+workdir=$(mktemp -d)
+printf '# Demo\n\n## Sources\n\n- A & B\n- C\n' > "$workdir/in.md"
+python3 examples/md2html.py "$workdir/in.md" "$workdir/out.html"
+cat "$workdir/out.html"
+```
+
+The output drops the manuscript title, retains the Sources heading and emits a two-item HTML list with an escaped ampersand. The converter supports a small house subset of Markdown.

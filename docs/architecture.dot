@@ -1,0 +1,17 @@
+digraph Edition {
+ graph [bgcolor="#fcfaf7", pad=.32, ranksep=.42, nodesep=.32, fontname="DejaVu Sans", label="THE DOLL FILES   /   EDITION ARCHITECTURE",labelloc=t,fontsize=18,fontcolor="#352a27"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#cbbdb1",fillcolor="#ffffff",fontcolor="#352a27",margin=".18,.13"];
+ edge [color="#807267",arrowsize=.65];
+ archive [label="Private IP catalogue\nManuscripts and original art"];
+ founder [label="Founder / editorial director\nArgument and assignment"];
+ edit [label="Editorial Grok Bot\nSource memo and edition brief"];
+ web [label="Web Architect · Grok Bot\nStatic-site package"];
+ film [label="Film production · Grok Bot / Work\nMaster, captions and artwork"];
+ gate [label="Founder approval\nVersion, destination and rights",fillcolor="#683d30",fontcolor=white];
+ site [label="Publication website\nArticle, sources and film"];
+ dist [label="Distribution\nVideo, social and newsletter"];
+ money [label="Commercial checks\nLicensing inquiries / platform status"];
+ ledger [label="Operations · ChatGPT Work\nAssets, release receipts and open items",fillcolor="#eee6da"];
+ {rank=same;archive;founder} {rank=same;web;film} {rank=same;site;dist}
+ archive -> edit; founder -> edit; edit -> web;edit -> film;web -> gate;film -> gate;gate -> site;gate -> dist;site -> money;dist -> money;site -> ledger;dist -> ledger;money -> ledger;
+}
