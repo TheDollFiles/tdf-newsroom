@@ -1,24 +1,26 @@
 # The Doll Files newsroom
 
-I run the editorial desk. Specialized Grok Bots help turn an original argument into a sourced article, a static-site build and a film package. ChatGPT Work shares rendering duties and maintains operational records. I approve each public edition.
+I run The Doll Files. I choose an argument from my original archive and build the first visual edition as a carousel with the copper-haired Doll. The website is my permanent editorial home. I decide which essays are public and which stories warrant a silent film.
 
-Start with [the Jensen II release](docs/jensen-release.md), then follow an edition through the [operating architecture](docs/architecture.md). The [working examples](examples/) identify the founder as specifier and Grok Bot as code author.
+Start with the [current publishing pipeline](docs/publishing-pipeline.md). The December 9, 2026 directive sets production order. Under the December 11 hold, X publishing remains suspended and every other release needs fresh approval for the exact edition, destination and action. Earlier examples describe their own dates.
+
+The [operating architecture](docs/architecture.md) explains how specialized Grok Bots and ChatGPT Work share production and recordkeeping. [Jensen II](docs/jensen-release.md) is a historical release example. The [working examples](examples/) identify the founder as specifier and Grok Bot as code author.
 
 ## What's here
 
 | File | What it covers |
 |---|---|
-| [docs/publishing-pipeline.md](docs/publishing-pipeline.md) | Historical X-first release sequence and its verification checks |
+| [docs/publishing-pipeline.md](docs/publishing-pipeline.md) | Carousel production, independent editions, approval checks and the dated X-first record |
 | [docs/verification-rules.md](docs/verification-rules.md) | VERIFIED / UNVERIFIED labels and what happens when a check fails |
 | [docs/routines.md](docs/routines.md) | The recurring reports: nightly newsroom report, morning brief, daily video brief |
 | [docs/video-packages.md](docs/video-packages.md) | How a silent, faceless video essay gets packaged for release |
 | [docs/site-build.md](docs/site-build.md) | How the static site is built, checked and deployed |
 | [docs/agents-and-approvals.md](docs/agents-and-approvals.md) | Who does what, and what always needs my approval |
 | [docs/how-tdf-runs-on-agents.md](docs/how-tdf-runs-on-agents.md) | A public explainer of the same split, in my voice |
-| [DELIVERABLES.md](DELIVERABLES.md) | Every published File, newest first, from the live sitemap |
+| [DELIVERABLES.md](DELIVERABLES.md) | Historical inventory drawn from the sitemap at the time of review |
 | [examples/](examples/) | Scripts and files the agents wrote, copied as written except marked redactions |
 
-## Dated operating snapshot
+## Historical operating snapshot, November 28 to December 6, 2026
 
 - 49 Files published on thedollfiles.com since Oct 16, 2026 (sitemap checked Dec 5, 2026: 64 URLs, 49 under /files/).
 - 3 public videos on YouTube and 3 embedded on the site (checked Dec 5, 2026). View counts are in single and low double digits.
@@ -30,7 +32,7 @@ What this repo shows is the operation's output and how carefully it's checked. I
 
 ## Rules that never bend
 
-1. Nothing public without my explicit approval: no posts, uploads, deploys, emails or spending.
+1. I explicitly approve posts, uploads, scheduling, public edits, deploys, emails, account changes and spending separately.
 2. Every factual, legal, court, quote or number claim gets checked before it ships. A claim that fails the check gets flagged. It never gets swapped for an invented "correction".
 3. Pseudonymous: no legal name, face, voice clone or location. AI voice and TTS are banned, and so are realistic AI images or video of real people.
 4. Each agent keeps its own lane, and records say which agent made what.

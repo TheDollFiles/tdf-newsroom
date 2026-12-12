@@ -16,4 +16,8 @@ Exit codes: 0 pass, 2 check failure, 3 privacy failure, 4 infrastructure unavail
 
 ## Site rules
 
-Newest first. Each Article is added the same day it goes live on X, with the exact title, cover, date and published text. No em dashes. Bylines credit the brand.
+Follow the [publishing pipeline](publishing-pipeline.md). Since December 9, 2026, the website has its own release decision. The former same-day X mirror rule survives in the historical record only.
+
+Use the approved site title, cover, date and text. Keep public listings newest first. Check that hidden essays stay out of public routes, indexes, feeds and sitemaps. No em dashes. Bylines credit the brand.
+
+I authorize deployment of the exact version and zip hash in the Web Architect’s own chat. Record the build as the new approved baseline only after the live check passes.
