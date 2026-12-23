@@ -1,6 +1,6 @@
 # The Doll Files newsroom
 
-I run The Doll Files, an independent publication about power: Latin American politics, sovereignty, elite power, technology and culture. I set the arguments, the standards and the approval rules. AI agents, led by Grok Bot, do research support, site builds, audiovisual quality control, browser-based scheduling and verification scripts. I'm not a programmer.
+The Doll Files is an independent political intelligence and multimedia publication covering Latin American politics, sovereignty, institutional power, technology and culture. I define the editorial direction, agent workflows, verification standards and approval gates. Grok Bot and other AI systems support research, site builds, audiovisual quality control, browser-based scheduling and verification tooling. The scripts are AI-assisted; my role is that of founder, workflow designer and evaluator.
 
 The website ([thedollfiles.com](https://thedollfiles.com)) is my permanent editorial home. Nothing publishes, is scheduled, is deleted or is spent without my approval.
 
@@ -18,7 +18,7 @@ This replaced the older silent, artwork-heavy essay format. The older format is 
 
 ## Audiovisual quality control
 
-Every film goes through a full watch-with-sound inspection before release, checking:
+The release standard requires full watch-with-sound inspection before release. Automated technical checks alone do not complete this gate. The review checks:
 
 1. Soundtrack continuity (no dropouts, dead silence or glitch artifacts).
 2. Readable timed on-screen text.
@@ -48,6 +48,17 @@ Technical checks run locally with `ffprobe` and `ffmpeg`: stream durations, sile
 | [examples/](examples/) | Scripts and files the agents wrote, copied as written except marked redactions | Historical |
 
 X publishing has been suspended since December 2026. Earlier documents describe their own dates.
+
+## Production evidence — December 23, 2026
+
+- Seven films available on the publication website.
+- Twenty of twenty approved film masters passed SHA-256 reconciliation, full audiovisual decode and technical continuity checks, per the dated production register.
+- Full subjective listening and some platform placements remain outstanding; a technical pass does not imply a human listen-through or a public release.
+- The newsroom retains original masters, tracks exact approved versions and checks replacements before retiring superseded slots.
+- Public technical evidence: [media QC utility](scripts/audio_qc_and_repair.sh), [privacy and link verification](docs/privacy-and-link-verification.md) and [agent approvals](docs/agents-and-approvals.md).
+- [Grok build and evaluation plan](docs/grok-builder-portfolio.md) documents proposed next work, not completed benchmark results.
+
+The previous December 18 and historical November/December snapshots remain as dated records.
 
 ## Verified results, December 18, 2026
 
