@@ -1,0 +1,17 @@
+name: Offline newsroom checks
+on: [push]
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: bash tests/audio_demo.sh
+      - run: python3 scripts/evaluate.py >> "$GITHUB_STEP_SUMMARY"
+      - run: python3 scripts/evaluate.py --json
