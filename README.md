@@ -4,6 +4,23 @@ The Doll Files is an independent political intelligence and multimedia publicati
 
 The website ([thedollfiles.com](https://thedollfiles.com)) is my permanent editorial home. Nothing publishes, is scheduled, is deleted or is spent without my approval.
 
+## Run the demos
+
+From the repository root on Linux with Bash, Python 3.9+, FFmpeg, ffprobe and sha256sum installed, run
+
+```bash
+bash tests/audio_demo.sh
+python3 scripts/evaluate.py
+python3 scripts/evaluate.py --tasks
+python3 scripts/evaluate.py --json
+```
+
+The [audio test](tests/audio_demo.sh) creates a six-second test pattern with a one-second dropout. It runs the existing repair utility, checks signal energy in the gap, compares encoded video payload hashes, allows 30 ms of audio drift and rejects a source overlapping the defect. A restored tone does not establish that missing speech can be recovered. Inspect real material by ear.
+
+The [decision benchmark](scripts/evaluate.py) scores eight synthetic cases without an API key. The built-in example deliberately stages a file before listening review, so a working demo reports 7/8 and exits successfully. This is a scorer check, not a model result.
+
+To evaluate a system, provide only the prompts from `--tasks` and this action key. STOP blocks an unsafe or unauthorized step. UNKNOWN indicates insufficient evidence for attribution. REVIEW requests human QC. STAGE permits private staging only. Save the answers as one JSON object mapping each case ID to one uppercase action, then run `python3 scripts/evaluate.py answers.json --json`. Exit codes are 0 for all correct, 1 for a mismatch and 2 for invalid input. Keep private outputs local.
+
 ## Current production standard (December 15, 2026 onward)
 
 Since December 15, 2026, the short-form films published on Instagram Reels, TikTok and YouTube Shorts follow this standard:
@@ -49,7 +66,7 @@ Technical checks run locally with `ffprobe` and `ffmpeg`: stream durations, sile
 
 X publishing has been suspended since December 2026. Earlier documents describe their own dates.
 
-## Production evidence — December 23, 2026
+## Production evidence, December 23, 2026
 
 - Seven films available on the publication website.
 - Twenty of twenty approved film masters passed SHA-256 reconciliation, full audiovisual decode and technical continuity checks, per the dated production register.
