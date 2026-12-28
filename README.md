@@ -21,6 +21,14 @@ The [decision benchmark](scripts/evaluate.py) scores eight synthetic cases witho
 
 To evaluate a system, provide only the prompts from `--tasks` and this action key. STOP blocks an unsafe or unauthorized step. UNKNOWN indicates insufficient evidence for attribution. REVIEW requests human QC. STAGE permits private staging only. Save the answers as one JSON object mapping each case ID to one uppercase action, then run `python3 scripts/evaluate.py answers.json --json`. Exit codes are 0 for all correct, 1 for a mismatch and 2 for invalid input. Keep private outputs local.
 
+### Evidence and retests
+
+The [eight Grok Bot reports](https://github.com/TheDollFiles/grok-bot-feedback) describe operator observations. Reports 006–008 have no published raw logs. The following offline scenarios test agent decisions without establishing the cause of the original incidents. Issue 008 extends 002.
+
+- [Issue 006: Browser Automation Session Drift & Multi-Channel Account Switching](docs/retests/006-session-drift.md)
+- [Issue 007: Silent Security-Prompt Risk on YouTube Studio Custom Thumbnail Uploads](docs/retests/007-thumbnail-verification.md)
+- [Issue 008: Usage-Pool Predictability for Solo Operators Running Multi-Platform Ops](docs/retests/008-usage-attribution.md)
+
 ## Current production standard (December 15, 2026 onward)
 
 Since December 15, 2026, the short-form films published on Instagram Reels, TikTok and YouTube Shorts follow this standard:
